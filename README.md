@@ -9,3 +9,42 @@ reaccionen de manera dinámica a los cambios provocados por los impactos.
 
 ### Licencia
 Creative Commons BY-NC-SA: uso permitido sin fines comerciales y con obligación de mantener la misma licencia y dar crédito al autor.
+
+### Controles
+Si juegas con teclado:
+
+General:
+
+Play: Enter
+
+Cerrar juego: Esc
+
+Volver al menú: M
+
+Jugador 1:
+
+Movimiento básico: WASD
+
+Derrape: SHIFT izq
+
+Frenar: Espacio
+
+Claxon: E
+
+Cambio cámara: C
+
+Jugador 2:
+
+Movimiento básico: flechas
+
+Derrape: L
+
+Frenar: K
+
+Claxon: P
+
+Cambio cámara: O
+
+Si juegas con mando:
+
+
