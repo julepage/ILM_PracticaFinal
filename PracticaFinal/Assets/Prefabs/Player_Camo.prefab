@@ -841,7 +841,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputCocheMandoFinal
   coche: {fileID: 9008055077873361752}
   camara: {fileID: 1459874966914105080}
-  numeroJugador: 2
+  numeroJugador: 1
 --- !u!1001 &3711503199550857186
 PrefabInstance:
   m_ObjectHideFlags: 0

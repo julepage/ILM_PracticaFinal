@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ControlNiebla : MonoBehaviour
 {
-    public KeyCode teclaNiebla = KeyCode.F;
+    KeyCode teclaNiebla = KeyCode.N;
 
     public Material materialNiebla;
 
@@ -24,7 +24,19 @@ public class ControlNiebla : MonoBehaviour
 
     void Update()
     {
-        if (Input.GetKeyDown(teclaNiebla))
+        bool cambiarNiebla = Input.GetKeyDown(teclaNiebla);
+
+        if (DatosControladores.idFisicoJ1 != -1 && Input.GetKeyDown($"joystick {DatosControladores.idFisicoJ1} button 2"))
+        {
+            cambiarNiebla = true;
+        }
+
+        if (DatosControladores.idFisicoJ2 != -1 && Input.GetKeyDown($"joystick {DatosControladores.idFisicoJ2} button 2"))
+        {
+            cambiarNiebla = true;
+        }
+
+        if (cambiarNiebla)
         {
             estaActiva = !estaActiva;
 

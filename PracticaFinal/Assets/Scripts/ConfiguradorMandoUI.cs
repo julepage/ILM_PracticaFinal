@@ -3,34 +3,52 @@ using TMPro;
 
 public class ConfiguradorMandosUI : MonoBehaviour
 {
-    [Header("Referencias de la UI")]
     public TMP_Text textoIndicador;
     public GameObject panelConfigurador;
 
-    private int pasoAsignacion = 1;
+    public GameObject grupoEleccionModo;
+
+    private int pasoAsignacion = 0;
 
     void Start()
     {
         if (panelConfigurador != null) panelConfigurador.SetActive(true);
-        ActualizarTextoUI("JUGADOR 1: Pulsa 'A' en tu mando");
+        if (grupoEleccionModo != null) grupoEleccionModo.SetActive(true);
+
+        ActualizarTextoUI("¿Cómo queréis jugar?");
     }
 
     void Update()
     {
-        if (pasoAsignacion > 2) return;
+        if (pasoAsignacion < 1 || pasoAsignacion > 2) return;
 
-        // ESCANEAMOS LOS 8 PUERTOS (Crucial para detectar mandos en cualquier PC)
         for (int i = 1; i <= 8; i++)
         {
             if (Input.GetKeyDown($"joystick {i} button 0"))
             {
-                // Evitamos que el J2 elija el mismo mando que el J1
                 if (pasoAsignacion == 2 && i == DatosControladores.idFisicoJ1) continue;
 
                 ProcesarAsignacion(i);
                 break;
             }
         }
+    }
+
+    public void OpcionTecladoSeleccionada()
+    {
+        DatosControladores.idFisicoJ1 = -1;
+        DatosControladores.idFisicoJ2 = -1;
+
+        pasoAsignacion = 3;
+        FinalizarConfiguracion();
+    }
+
+    public void OpcionMandoSeleccionada()
+    {
+        if (grupoEleccionModo != null) grupoEleccionModo.SetActive(false);
+
+        pasoAsignacion = 1;
+        ActualizarTextoUI("JUGADOR 1: Pulsa 'A' en tu mando");
     }
 
     void ProcesarAsignacion(int idMandoDetectado)
@@ -55,7 +73,7 @@ public class ConfiguradorMandosUI : MonoBehaviour
 
     void FinalizarConfiguracion()
     {
-        ActualizarTextoUI("¡Mandos Listos!");
+        ActualizarTextoUI("¡Todo listo!");
         if (panelConfigurador != null)
             panelConfigurador.SetActive(false);
     }

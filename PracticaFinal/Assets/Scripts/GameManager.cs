@@ -5,14 +5,16 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
 
-    //personajes
+    // Personajes
     public int personajeJugador1 = 0;
     public int personajeJugador2 = 0;
-    public GameObject[] personajes;//aqui metemos los prefabs de coches distintos en orden
+    public System.Collections.Generic.Dictionary<string, Color> coloresJugador1 = new System.Collections.Generic.Dictionary<string, Color>();
+    public System.Collections.Generic.Dictionary<string, Color> coloresJugador2 = new System.Collections.Generic.Dictionary<string, Color>();
+    public GameObject[] personajes; // Aquí metemos los prefabs de coches distintos en orden
 
     void Awake()
     {
-        //singleton
+        // Singleton
         if (instance == null)
         {
             instance = this;
@@ -26,15 +28,14 @@ public class GameManager : MonoBehaviour
 
     void Update()
     {
-        //para salir luego de la build
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown("joystick button 3"))
         {
             Application.Quit();
         }
 
-        if (Input.GetKeyDown(KeyCode.Return))
+        if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown("joystick button 1"))
         {
-            //solo desde menu
+            // Solo se permite desde la escena del Menú
             if (SceneManager.GetActiveScene().name == "Menu")
             {
                 CambiarEscena("Arena");
@@ -42,7 +43,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    //cambio de escena
+    //Cambio de escena
     public void CambiarEscena(string nombreEscena)
     {
         SceneManager.LoadScene(nombreEscena);

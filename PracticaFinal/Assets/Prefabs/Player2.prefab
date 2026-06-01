@@ -260,6 +260,7 @@ GameObject:
   - component: {fileID: 451530447159162651}
   - component: {fileID: 3991005452117104555}
   - component: {fileID: 3678813691309769842}
+  - component: {fileID: 3283332582517684288}
   m_Layer: 0
   m_Name: CAR2
   m_TagString: Untagged
@@ -345,15 +346,6 @@ MonoBehaviour:
   centroDeMasaOffset: {x: 0, y: -0.5, z: 0}
   multiplicadorGiroVolante: 10
   offsetRotacionRueda: {x: 0, y: 0, z: 90}
-  tipoControl: 2
-  mando1_Giro: Horizontal_M1
-  mando1_Acelerar: Vertical_M1
-  mando1_FrenoR2: Freno_M1
-  mando1_DerrapeL2: Derrape_M1
-  mando2_Giro: Horizontal_M2
-  mando2_Acelerar: Vertical_M2
-  mando2_FrenoR2: Freno_M2
-  mando2_DerrapeL2: Derrape_M2
 --- !u!114 &6334459146652033757
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -500,6 +492,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputCocheWASD
   coche: {fileID: 6120481113209417815}
   camara: {fileID: 8532003881164282571}
+--- !u!114 &3283332582517684288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1485435384457121398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad2b355d2667d3f4dbd69adcd8170f69, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InputCocheMandoFinal
+  coche: {fileID: 6120481113209417815}
+  camara: {fileID: 8532003881164282571}
+  numeroJugador: 1
 --- !u!1 &1815259256963972543
 GameObject:
   m_ObjectHideFlags: 0

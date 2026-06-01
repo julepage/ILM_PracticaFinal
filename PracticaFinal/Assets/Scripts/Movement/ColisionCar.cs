@@ -3,19 +3,16 @@ using System.Collections.Generic;
 
 public class CollisionCar : MonoBehaviour
 {
-    [Header("Configuración Base")]
     public float baseRadius = 0.5f;
     public float baseStrength = 0.15f;
     public float minDamageForce = 5f;
     public float maxStrengthLimit = 0.6f;
 
-    [Header("Ajustes de Realismo")]
     [Range(0.1f, 2f)] public float shockwaveExpansion = 0.5f;
     [Range(0.1f, 1f)] public float fusionDistanceFactor = 0.7f;
 
     private List<Material> materialesHijos = new List<Material>();
 
-    // Sincronizado exactamente con las 64 posiciones del shader
     private const int MAX_IMPACTS = 64;
 
     private List<Vector3> padreLocalImpacts = new List<Vector3>();
@@ -77,7 +74,6 @@ public class CollisionCar : MonoBehaviour
         bool golpeFusionado = false;
         float distanciaMinimaFusion = baseRadius * fusionDistanceFactor;
 
-        // Buscamos si el golpe actual reactiva o empeora una abolladura existente
         for (int i = 0; i < padreLocalImpacts.Count; i++)
         {
             if (Vector3.Distance(padreLocalImpacts[i], puntoLocalPadre) < distanciaMinimaFusion)
@@ -91,13 +87,10 @@ public class CollisionCar : MonoBehaviour
             }
         }
 
-        // Si es un bollo nuevo en un área limpia del coche
         if (!golpeFusionado)
         {
             if (padreLocalImpacts.Count >= MAX_IMPACTS)
             {
-                // Solo si el coche es golpeado en más de 64 sitios completamente distintos, 
-                // empezará a reciclar la abolladura más vieja.
                 padreLocalImpacts.RemoveAt(0);
                 padreLocalDirections.RemoveAt(0);
                 impactRadii.RemoveAt(0);

@@ -677,7 +677,7 @@ InputManager:
     type: 0
     axis: 1
     joyNum: 2
-      - serializedVersion: 3
+  - serializedVersion: 3
     m_Name: Acelerar_M3
     descriptiveName: 
     descriptiveNegativeName: 
@@ -692,7 +692,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 3
   - serializedVersion: 3
     m_Name: Giro_M3
     descriptiveName: 
@@ -708,7 +708,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 3
   - serializedVersion: 3
     m_Name: Freno_M3
     descriptiveName: 
@@ -724,7 +724,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 3
   - serializedVersion: 3
     m_Name: Derrape_M3
     descriptiveName: 
@@ -740,7 +740,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 3
   - serializedVersion: 3
     m_Name: Claxon_M3
     descriptiveName: 
@@ -756,7 +756,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 3
   - serializedVersion: 3
     m_Name: Camara_M3
     descriptiveName: 
@@ -772,8 +772,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 3
+  - serializedVersion: 3
     m_Name: Acelerar_M4
     descriptiveName: 
     descriptiveNegativeName: 
@@ -788,7 +788,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 4
   - serializedVersion: 3
     m_Name: Giro_M4
     descriptiveName: 
@@ -804,7 +804,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 4
   - serializedVersion: 3
     m_Name: Freno_M4
     descriptiveName: 
@@ -820,7 +820,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 4
   - serializedVersion: 3
     m_Name: Derrape_M4
     descriptiveName: 
@@ -836,7 +836,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 4
   - serializedVersion: 3
     m_Name: Claxon_M4
     descriptiveName: 
@@ -852,7 +852,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 4
   - serializedVersion: 3
     m_Name: Camara_M4
     descriptiveName: 
@@ -868,8 +868,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 4
+  - serializedVersion: 3
     m_Name: Acelerar_M5
     descriptiveName: 
     descriptiveNegativeName: 
@@ -884,7 +884,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 5
   - serializedVersion: 3
     m_Name: Giro_M5
     descriptiveName: 
@@ -900,7 +900,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 5
   - serializedVersion: 3
     m_Name: Freno_M5
     descriptiveName: 
@@ -916,7 +916,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 5
   - serializedVersion: 3
     m_Name: Derrape_M5
     descriptiveName: 
@@ -932,7 +932,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 5
   - serializedVersion: 3
     m_Name: Claxon_M5
     descriptiveName: 
@@ -948,7 +948,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 5
   - serializedVersion: 3
     m_Name: Camara_M5
     descriptiveName: 
@@ -964,8 +964,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 5
+  - serializedVersion: 3
     m_Name: Acelerar_M6
     descriptiveName: 
     descriptiveNegativeName: 
@@ -980,7 +980,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 6
   - serializedVersion: 3
     m_Name: Giro_M6
     descriptiveName: 
@@ -996,7 +996,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 6
   - serializedVersion: 3
     m_Name: Freno_M6
     descriptiveName: 
@@ -1012,7 +1012,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 6
   - serializedVersion: 3
     m_Name: Derrape_M6
     descriptiveName: 
@@ -1028,7 +1028,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 6
   - serializedVersion: 3
     m_Name: Claxon_M6
     descriptiveName: 
@@ -1044,7 +1044,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 6
   - serializedVersion: 3
     m_Name: Camara_M6
     descriptiveName: 
@@ -1060,8 +1060,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 6
+  - serializedVersion: 3
     m_Name: Acelerar_M7
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1076,7 +1076,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 7
   - serializedVersion: 3
     m_Name: Giro_M7
     descriptiveName: 
@@ -1092,7 +1092,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 7
   - serializedVersion: 3
     m_Name: Freno_M7
     descriptiveName: 
@@ -1108,7 +1108,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 7
   - serializedVersion: 3
     m_Name: Derrape_M7
     descriptiveName: 
@@ -1124,7 +1124,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 7
   - serializedVersion: 3
     m_Name: Claxon_M7
     descriptiveName: 
@@ -1140,7 +1140,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 7
   - serializedVersion: 3
     m_Name: Camara_M7
     descriptiveName: 
@@ -1156,8 +1156,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 7
+  - serializedVersion: 3
     m_Name: Acelerar_M8
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1172,7 +1172,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 8
   - serializedVersion: 3
     m_Name: Giro_M8
     descriptiveName: 
@@ -1188,7 +1188,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 8
   - serializedVersion: 3
     m_Name: Freno_M8
     descriptiveName: 
@@ -1204,7 +1204,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 8
   - serializedVersion: 3
     m_Name: Derrape_M8
     descriptiveName: 
@@ -1220,7 +1220,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 8
   - serializedVersion: 3
     m_Name: Claxon_M8
     descriptiveName: 
@@ -1236,7 +1236,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 8
   - serializedVersion: 3
     m_Name: Camara_M8
     descriptiveName: 
@@ -1252,8 +1252,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 8
+  - serializedVersion: 3
     m_Name: Acelerar_M9
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1268,7 +1268,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 9
   - serializedVersion: 3
     m_Name: Giro_M9
     descriptiveName: 
@@ -1284,7 +1284,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 9
   - serializedVersion: 3
     m_Name: Freno_M9
     descriptiveName: 
@@ -1300,7 +1300,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 9
   - serializedVersion: 3
     m_Name: Derrape_M9
     descriptiveName: 
@@ -1316,7 +1316,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 9
   - serializedVersion: 3
     m_Name: Claxon_M9
     descriptiveName: 
@@ -1332,7 +1332,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 9
   - serializedVersion: 3
     m_Name: Camara_M9
     descriptiveName: 
@@ -1348,8 +1348,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 9
+  - serializedVersion: 3
     m_Name: Acelerar_M10
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1364,7 +1364,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 10
   - serializedVersion: 3
     m_Name: Giro_M10
     descriptiveName: 
@@ -1380,7 +1380,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 10
   - serializedVersion: 3
     m_Name: Freno_M10
     descriptiveName: 
@@ -1396,7 +1396,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 10
   - serializedVersion: 3
     m_Name: Derrape_M10
     descriptiveName: 
@@ -1412,7 +1412,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 10
   - serializedVersion: 3
     m_Name: Claxon_M10
     descriptiveName: 
@@ -1428,7 +1428,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 10
   - serializedVersion: 3
     m_Name: Camara_M10
     descriptiveName: 
@@ -1444,8 +1444,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 10
+  - serializedVersion: 3
     m_Name: Acelerar_M11
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1460,7 +1460,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 11
   - serializedVersion: 3
     m_Name: Giro_M11
     descriptiveName: 
@@ -1476,7 +1476,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 11
   - serializedVersion: 3
     m_Name: Freno_M11
     descriptiveName: 
@@ -1492,7 +1492,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 11
   - serializedVersion: 3
     m_Name: Derrape_M11
     descriptiveName: 
@@ -1508,7 +1508,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 11
   - serializedVersion: 3
     m_Name: Claxon_M11
     descriptiveName: 
@@ -1524,7 +1524,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 11
   - serializedVersion: 3
     m_Name: Camara_M11
     descriptiveName: 
@@ -1540,8 +1540,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 11
+  - serializedVersion: 3
     m_Name: Acelerar_M12
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1556,7 +1556,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 12
   - serializedVersion: 3
     m_Name: Giro_M12
     descriptiveName: 
@@ -1572,7 +1572,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 12
   - serializedVersion: 3
     m_Name: Freno_M12
     descriptiveName: 
@@ -1588,7 +1588,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 12
   - serializedVersion: 3
     m_Name: Derrape_M12
     descriptiveName: 
@@ -1604,7 +1604,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 12
   - serializedVersion: 3
     m_Name: Claxon_M12
     descriptiveName: 
@@ -1620,7 +1620,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 12
   - serializedVersion: 3
     m_Name: Camara_M12
     descriptiveName: 
@@ -1636,8 +1636,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 12
+  - serializedVersion: 3
     m_Name: Acelerar_M13
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1652,7 +1652,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 13
   - serializedVersion: 3
     m_Name: Giro_M13
     descriptiveName: 
@@ -1668,7 +1668,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 13
   - serializedVersion: 3
     m_Name: Freno_M13
     descriptiveName: 
@@ -1684,7 +1684,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 13
   - serializedVersion: 3
     m_Name: Derrape_M13
     descriptiveName: 
@@ -1700,7 +1700,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 13
   - serializedVersion: 3
     m_Name: Claxon_M13
     descriptiveName: 
@@ -1716,7 +1716,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 13
   - serializedVersion: 3
     m_Name: Camara_M13
     descriptiveName: 
@@ -1732,8 +1732,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 13
+  - serializedVersion: 3
     m_Name: Acelerar_M14
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1748,7 +1748,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 14
   - serializedVersion: 3
     m_Name: Giro_M14
     descriptiveName: 
@@ -1764,7 +1764,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 14
   - serializedVersion: 3
     m_Name: Freno_M14
     descriptiveName: 
@@ -1780,7 +1780,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 14
   - serializedVersion: 3
     m_Name: Derrape_M14
     descriptiveName: 
@@ -1796,7 +1796,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 14
   - serializedVersion: 3
     m_Name: Claxon_M14
     descriptiveName: 
@@ -1812,7 +1812,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 14
   - serializedVersion: 3
     m_Name: Camara_M14
     descriptiveName: 
@@ -1828,8 +1828,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 14
+  - serializedVersion: 3
     m_Name: Acelerar_M15
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1844,7 +1844,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 15
   - serializedVersion: 3
     m_Name: Giro_M15
     descriptiveName: 
@@ -1860,7 +1860,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 15
   - serializedVersion: 3
     m_Name: Freno_M15
     descriptiveName: 
@@ -1876,7 +1876,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 15
   - serializedVersion: 3
     m_Name: Derrape_M15
     descriptiveName: 
@@ -1892,7 +1892,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 15
   - serializedVersion: 3
     m_Name: Claxon_M15
     descriptiveName: 
@@ -1908,7 +1908,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 15
   - serializedVersion: 3
     m_Name: Camara_M15
     descriptiveName: 
@@ -1924,8 +1924,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 15
+  - serializedVersion: 3
     m_Name: Acelerar_M16
     descriptiveName: 
     descriptiveNegativeName: 
@@ -1940,7 +1940,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Giro_M16
     descriptiveName: 
@@ -1956,7 +1956,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Freno_M16
     descriptiveName: 
@@ -1972,7 +1972,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Derrape_M16
     descriptiveName: 
@@ -1988,7 +1988,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Claxon_M16
     descriptiveName: 
@@ -2004,7 +2004,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Camara_M16
     descriptiveName: 
@@ -2020,8 +2020,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 16
+  - serializedVersion: 3
     m_Name: Acelerar_M17
     descriptiveName: 
     descriptiveNegativeName: 
@@ -2036,7 +2036,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Giro_M17
     descriptiveName: 
@@ -2052,7 +2052,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Freno_M17
     descriptiveName: 
@@ -2068,7 +2068,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Derrape_M17
     descriptiveName: 
@@ -2084,7 +2084,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Claxon_M17
     descriptiveName: 
@@ -2100,7 +2100,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Camara_M17
     descriptiveName: 
@@ -2116,8 +2116,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 16
+  - serializedVersion: 3
     m_Name: Acelerar_M18
     descriptiveName: 
     descriptiveNegativeName: 
@@ -2132,7 +2132,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Giro_M18
     descriptiveName: 
@@ -2148,7 +2148,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Freno_M18
     descriptiveName: 
@@ -2164,7 +2164,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Derrape_M18
     descriptiveName: 
@@ -2180,7 +2180,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Claxon_M18
     descriptiveName: 
@@ -2196,7 +2196,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Camara_M18
     descriptiveName: 
@@ -2212,8 +2212,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 16
+  - serializedVersion: 3
     m_Name: Acelerar_M19
     descriptiveName: 
     descriptiveNegativeName: 
@@ -2228,7 +2228,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Giro_M19
     descriptiveName: 
@@ -2244,7 +2244,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Freno_M19
     descriptiveName: 
@@ -2260,7 +2260,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Derrape_M19
     descriptiveName: 
@@ -2276,7 +2276,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Claxon_M19
     descriptiveName: 
@@ -2292,7 +2292,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Camara_M19
     descriptiveName: 
@@ -2308,8 +2308,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 16
+  - serializedVersion: 3
     m_Name: Acelerar_M20
     descriptiveName: 
     descriptiveNegativeName: 
@@ -2324,7 +2324,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Giro_M20
     descriptiveName: 
@@ -2340,7 +2340,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Freno_M20
     descriptiveName: 
@@ -2356,7 +2356,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Derrape_M20
     descriptiveName: 
@@ -2372,7 +2372,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Claxon_M20
     descriptiveName: 
@@ -2388,7 +2388,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Camara_M20
     descriptiveName: 
@@ -2404,8 +2404,8 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
-      - serializedVersion: 3
+    joyNum: 16
+  - serializedVersion: 3
     m_Name: Acelerar_M21
     descriptiveName: 
     descriptiveNegativeName: 
@@ -2420,7 +2420,7 @@ InputManager:
     invert: 1
     type: 2
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Giro_M21
     descriptiveName: 
@@ -2436,7 +2436,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 0
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Freno_M21
     descriptiveName: 
@@ -2452,7 +2452,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 9
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Derrape_M21
     descriptiveName: 
@@ -2468,7 +2468,7 @@ InputManager:
     invert: 0
     type: 2
     axis: 8
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Claxon_M21
     descriptiveName: 
@@ -2484,7 +2484,7 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   - serializedVersion: 3
     m_Name: Camara_M21
     descriptiveName: 
@@ -2500,5 +2500,5 @@ InputManager:
     invert: 0
     type: 0
     axis: 1
-    joyNum: 2
+    joyNum: 16
   m_UsePhysicalKeys: 1
