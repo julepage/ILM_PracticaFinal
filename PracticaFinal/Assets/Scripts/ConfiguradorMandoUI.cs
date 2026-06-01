@@ -15,7 +15,7 @@ public class ConfiguradorMandosUI : MonoBehaviour
         if (panelConfigurador != null) panelConfigurador.SetActive(true);
         if (grupoEleccionModo != null) grupoEleccionModo.SetActive(true);
 
-        ActualizarTextoUI("¿Cómo queréis jugar?");
+        ActualizarTextoUI("¿Como    quieres    jugar?");
     }
 
     void Update()
@@ -48,7 +48,7 @@ public class ConfiguradorMandosUI : MonoBehaviour
         if (grupoEleccionModo != null) grupoEleccionModo.SetActive(false);
 
         pasoAsignacion = 1;
-        ActualizarTextoUI("JUGADOR 1: Pulsa 'A' en tu mando");
+        ActualizarTextoUI("JUGADOR  1: Pulsa  'A'  en  tu  mando");
     }
 
     void ProcesarAsignacion(int idMandoDetectado)
@@ -56,15 +56,15 @@ public class ConfiguradorMandosUI : MonoBehaviour
         if (pasoAsignacion == 1)
         {
             DatosControladores.idFisicoJ1 = idMandoDetectado;
-            Debug.Log($"Mando físico {idMandoDetectado} asignado al Jugador 1");
+            Debug.Log($"Mando  físico  {idMandoDetectado}  asignado  al  Jugador  1");
 
             pasoAsignacion = 2;
-            ActualizarTextoUI("JUGADOR 2: Pulsa 'A' en tu mando");
+            ActualizarTextoUI("JUGADOR  2:  Pulsa  'A'  en  tu  mando");//he dejado dos espacios porque se ve un poco junto con la letra que usamos
         }
         else if (pasoAsignacion == 2)
         {
             DatosControladores.idFisicoJ2 = idMandoDetectado;
-            Debug.Log($"Mando físico {idMandoDetectado} asignado al Jugador 2");
+            Debug.Log($"Mando  físico  {idMandoDetectado}  asignado  al  Jugador  2");
 
             pasoAsignacion = 3;
             FinalizarConfiguracion();
@@ -73,7 +73,7 @@ public class ConfiguradorMandosUI : MonoBehaviour
 
     void FinalizarConfiguracion()
     {
-        ActualizarTextoUI("¡Todo listo!");
+        ActualizarTextoUI("¡Todo  listo!");
         if (panelConfigurador != null)
             panelConfigurador.SetActive(false);
     }

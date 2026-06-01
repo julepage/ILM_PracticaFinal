@@ -29,10 +29,10 @@ public class ColorUIElement : MonoBehaviour
 
     string TraducirNombrePropiedad(string prop)
     {
-        if (prop == "_BaseColor" || prop == "_Color") return "Color Principal";
-        if (prop == "_DefaultColor") return "Color Base";
-        if (prop == "_Color1") return "Color Secundario";
-        if (prop == "_Color2") return "Detalles / Llantas";
+        if (prop == "_BaseColor" || prop == "_Color") return "COLOR";
+        if (prop == "_DefaultColor") return "Base";
+        if (prop == "_Color1") return "Color 1";
+        if (prop == "_Color2") return "Color 2";
         return prop.Replace("_", ""); 
     }
 }

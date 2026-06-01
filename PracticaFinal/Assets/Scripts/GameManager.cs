@@ -5,19 +5,18 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
 
-    // Personajes
+    //personajes
     public int personajeJugador1 = 0;
     public int personajeJugador2 = 0;
     public System.Collections.Generic.Dictionary<string, Color> coloresJugador1 = new System.Collections.Generic.Dictionary<string, Color>();
     public System.Collections.Generic.Dictionary<string, Color> coloresJugador2 = new System.Collections.Generic.Dictionary<string, Color>();
-    public GameObject[] personajes; // Aquí metemos los prefabs de coches distintos en orden
+    public GameObject[] personajes;
 
     void Awake()
     {
-        // Singleton
         if (instance == null)
         {
-            instance = this;
+            instance = this;//singleton
             DontDestroyOnLoad(gameObject);
         }
         else
@@ -35,15 +34,23 @@ public class GameManager : MonoBehaviour
 
         if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown("joystick button 1"))
         {
-            // Solo se permite desde la escena del Menú
+            //solo desde menu
             if (SceneManager.GetActiveScene().name == "Menu")
             {
                 CambiarEscena("Arena");
             }
         }
+
+        if (Input.GetKeyDown(KeyCode.M))
+        {
+            if (SceneManager.GetActiveScene().name == "Arena")
+            {
+                CambiarEscena("Menu");
+            }
+        }
     }
 
-    //Cambio de escena
+  
     public void CambiarEscena(string nombreEscena)
     {
         SceneManager.LoadScene(nombreEscena);
