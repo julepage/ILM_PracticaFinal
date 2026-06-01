@@ -944,7 +944,7 @@ MonoBehaviour:
   textoNombre: {fileID: 421211381}
   numeroJugador: 2
   prefabUIColor: {fileID: 353869447866816429, guid: c02c008400d58d2458c0827004bbf707, type: 3}
-  contenedorUI: {fileID: 0}
+  contenedorUI: {fileID: 522177692}
 --- !u!4 &307836234
 Transform:
   m_ObjectHideFlags: 0
@@ -1432,7 +1432,7 @@ GameObject:
   - component: {fileID: 522177694}
   - component: {fileID: 522177693}
   m_Layer: 5
-  m_Name: Contenedor_Colores_J1 (1)
+  m_Name: Contenedor_Colores_J2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1454,7 +1454,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -473, y: -288}
+  m_AnchoredPosition: {x: 482, y: -288}
   m_SizeDelta: {x: 100, y: 0}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &522177693
@@ -3002,7 +3002,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5e281e7ecf873c4da67e448ca0c3a1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlNiebla
-  teclaNiebla: 110
   materialNiebla: {fileID: 2100000, guid: ecdeedab9517b7c419c9a87909969215, type: 2}
   distanciaConNiebla: 5000
   distanciaSinNiebla: 100000000
