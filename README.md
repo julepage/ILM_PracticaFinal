@@ -13,13 +13,15 @@ Creative Commons BY-NC-SA: uso permitido sin fines comerciales y con obligación
 ### Controles
 Si juegas con teclado:
 
-General:
+General teclado/mando:
 
-Play: Enter
+Play: Enter / B
 
-Cerrar juego: Esc
+Cerrar juego: Esc / Y
 
-Volver al menú: M
+Volver al menú: M / B
+
+Quitar/poner niebla: N / X
 
 Jugador 1:
 
@@ -47,4 +49,13 @@ Cambio cámara: O
 
 Si juegas con mando:
 
+Movimiento básico: joystick izq
+
+Derrape: L2
+
+Frenar: R2
+
+Claxon: clic joystick drch
+
+Cambio cámara: A
 
