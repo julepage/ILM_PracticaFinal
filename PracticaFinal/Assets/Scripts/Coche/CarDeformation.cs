@@ -5,7 +5,6 @@ using UnityEngine;
 [RequireComponent(typeof(MeshCollider))]
 public class SoftMeshLight : MonoBehaviour
 {
-    [Header("Physics")]
     public Rigidbody rb;
 
     public float minImpactImpulse = 0.5f;

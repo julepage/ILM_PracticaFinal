@@ -1,4 +1,4 @@
-Shader "Custom/NightSky"
+Shader "Custom/Night"
 {
     Properties
     {

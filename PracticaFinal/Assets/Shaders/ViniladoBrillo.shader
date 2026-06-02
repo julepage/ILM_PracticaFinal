@@ -1,4 +1,4 @@
-Shader "Custom/URP_SingleColor_Lit"
+Shader "Custom/ViniladoBrillo"
 {
     Properties
     {
@@ -37,13 +37,11 @@ Shader "Custom/URP_SingleColor_Lit"
             #pragma vertex vert
             #pragma fragment frag
             
-            // Keywords de iluminación nativos de URP
             #pragma shader_feature_local_fragment _METALLICSPECGLOSSMAP
             #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE
             #pragma multi_compile _ _ADDITIONAL_LIGHTS
             #pragma multi_compile_fragment _ _SHADOWS_SOFT
 
-            // INCLUDES OFICIALES DE URP
             #include "Packages/com.unity.render-pipelines.universal/Shaders/LitInput.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
 
@@ -75,13 +73,10 @@ Shader "Custom/URP_SingleColor_Lit"
 
             half4 frag(Varyings input) : SV_Target
             {
-                // 1. Muestrear la textura base (si tiene)
+           
                 half4 albedoTex = SAMPLE_TEXTURE2D(_BaseMap, sampler_BaseMap, input.uv);
-
-                // 2. Aplicar el ÚNICO color modificado por los sliders
                 half3 albedoFinal = _BaseColor.rgb * albedoTex.rgb;
 
-                // 3. Inicializar datos de luces para el entorno
                 InputData inputData;
                 ZERO_INITIALIZE(InputData, inputData); 
                 
@@ -97,7 +92,7 @@ Shader "Custom/URP_SingleColor_Lit"
                 
                 inputData.bakedGI = SampleSH(inputData.normalWS);
 
-                // 4. Inicializar propiedades físicas de la superficie (Metallic 0, Smoothness 1)
+                //propiedades fisicas
                 SurfaceData surfaceData;
                 ZERO_INITIALIZE(SurfaceData, surfaceData); 
                 
@@ -108,13 +103,12 @@ Shader "Custom/URP_SingleColor_Lit"
                 surfaceData.occlusion = 1.0;
                 surfaceData.alpha = albedoTex.a * _BaseColor.a;
 
-                // 5. Renderizado seguro con el cálculo PBR directo
                 return UniversalFragmentPBR(inputData, surfaceData);
             }
             ENDHLSL
         }
 
-        // Pase para que el coche proyecte sombras reales en la pista
+        // sombras
         UsePass "Universal Render Pipeline/Lit/ShadowCaster"
     }
     

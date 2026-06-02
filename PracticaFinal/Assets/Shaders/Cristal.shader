@@ -1,4 +1,4 @@
-Shader "Custom/GlassShatter64"
+Shader "Custom/Cristal"
 {
     Properties
     {

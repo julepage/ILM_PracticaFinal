@@ -1,4 +1,4 @@
-Shader "Custom/TemplateCarDeform64_Toon_ConOutline"
+Shader "Custom/Toon"
 {
     Properties
     {

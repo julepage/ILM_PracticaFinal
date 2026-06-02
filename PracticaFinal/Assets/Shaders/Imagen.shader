@@ -1,4 +1,4 @@
-Shader "Custom/Image"
+Shader "Custom/Imagen"
 {
     Properties
     {

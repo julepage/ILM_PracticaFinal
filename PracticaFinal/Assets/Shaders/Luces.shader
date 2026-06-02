@@ -1,4 +1,4 @@
-Shader "Custom/LucesGlow"
+Shader "Custom/Luces"
 {
     Properties
     {

@@ -1,4 +1,4 @@
-Shader "Custom/MirrorRetrovisor"
+Shader "Custom/Espejo"
 {
     Properties
     {

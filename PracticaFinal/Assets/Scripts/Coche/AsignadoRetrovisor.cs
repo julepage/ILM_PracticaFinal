@@ -5,10 +5,8 @@ public class AsignadorRetrovisor : MonoBehaviour
     private Camera camaraEspejo;
     private RenderTexture texturaEspejo;
 
-    [Header("Carpeta donde quieres que se cree la camara del retrovisor")]
     public Transform carpetaDondeCrearLaCamara;
 
-    [Header("Material del espejo")]
     public Material materialEspejo;
 
     void Start()
