@@ -41,7 +41,7 @@ public class GameManager : MonoBehaviour
             }
         }
 
-        if (Input.GetKeyDown(KeyCode.M))
+        if (Input.GetKeyDown(KeyCode.M) || Input.GetKeyDown("joystick button 1"))
         {
             if (SceneManager.GetActiveScene().name == "Arena")
             {

@@ -14,8 +14,8 @@ public class InputCocheFlechas : MonoBehaviour
         if (Input.GetKey(KeyCode.LeftArrow)) giro = -1f;
         if (Input.GetKey(KeyCode.RightArrow)) giro = 1f;
 
-        bool freno = Input.GetKey(KeyCode.RightControl);//Frenar ctrl drch
-        bool derrape = Input.GetKey(KeyCode.RightShift);//derrapar shift drch
+        bool freno = Input.GetKey(KeyCode.K);//Frenar ctrl drch
+        bool derrape = Input.GetKey(KeyCode.L);//derrapar shift drch
         if (Input.GetKeyDown(KeyCode.P))
             coche.TocarClaxon();
         if (Input.GetKeyDown(KeyCode.O))

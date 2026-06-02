@@ -1,5 +1,5 @@
-using UnityEngine;
 using TMPro;
+using UnityEngine;
 
 public class ConfiguradorMandosUI : MonoBehaviour
 {
@@ -9,9 +9,18 @@ public class ConfiguradorMandosUI : MonoBehaviour
     public GameObject grupoEleccionModo;
 
     private int pasoAsignacion = 0;
+    private static bool yaConfigurado = false;
 
     void Start()
     {
+        if (yaConfigurado)
+        {
+            if (panelConfigurador != null) panelConfigurador.SetActive(false);
+            if (grupoEleccionModo != null) grupoEleccionModo.SetActive(false);
+            pasoAsignacion = 3;
+            return;
+        }
+
         if (panelConfigurador != null) panelConfigurador.SetActive(true);
         if (grupoEleccionModo != null) grupoEleccionModo.SetActive(true);
 
@@ -73,6 +82,7 @@ public class ConfiguradorMandosUI : MonoBehaviour
 
     void FinalizarConfiguracion()
     {
+        yaConfigurado = true;
         ActualizarTextoUI("¡Todo  listo!");
         if (panelConfigurador != null)
             panelConfigurador.SetActive(false);

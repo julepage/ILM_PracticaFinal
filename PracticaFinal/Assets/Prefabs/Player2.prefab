@@ -381,6 +381,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputCocheFlechas
   coche: {fileID: 6120481113209417815}
   camara: {fileID: 8532003881164282571}
+  sourceMotor: {fileID: 3991005452117104555}
+  sourceRalenti: {fileID: 3991005452117104555}
+  sourceDerrape: {fileID: 3991005452117104555}
+  sourceFreno: {fileID: 3991005452117104555}
+  motorClip: {fileID: 8300000, guid: 965c920d203e0f249b3acb9829d30501, type: 3}
+  ralentiClip: {fileID: 8300000, guid: fac11d327a7c4b847ab6eb3dc25f1edf, type: 3}
+  derrapeClip: {fileID: 8300000, guid: e7a10ef71a94969479c354173f8b8d50, type: 3}
+  frenoClip: {fileID: 8300000, guid: 02b8a4693f7e7df4f92bfce5a29b60a9, type: 3}
 --- !u!82 &3991005452117104555
 AudioSource:
   m_ObjectHideFlags: 0
@@ -492,6 +500,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputCocheWASD
   coche: {fileID: 6120481113209417815}
   camara: {fileID: 8532003881164282571}
+  sourceMotor: {fileID: 3991005452117104555}
+  sourceRalenti: {fileID: 3991005452117104555}
+  sourceDerrape: {fileID: 3991005452117104555}
+  sourceFreno: {fileID: 3991005452117104555}
+  motorClip: {fileID: 8300000, guid: 965c920d203e0f249b3acb9829d30501, type: 3}
+  ralentiClip: {fileID: 8300000, guid: fac11d327a7c4b847ab6eb3dc25f1edf, type: 3}
+  derrapeClip: {fileID: 8300000, guid: e7a10ef71a94969479c354173f8b8d50, type: 3}
+  frenoClip: {fileID: 8300000, guid: 02b8a4693f7e7df4f92bfce5a29b60a9, type: 3}
 --- !u!114 &3283332582517684288
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -507,6 +523,14 @@ MonoBehaviour:
   coche: {fileID: 6120481113209417815}
   camara: {fileID: 8532003881164282571}
   numeroJugador: 1
+  sourceMotor: {fileID: 3991005452117104555}
+  sourceRalenti: {fileID: 3991005452117104555}
+  sourceDerrape: {fileID: 3991005452117104555}
+  sourceFreno: {fileID: 3991005452117104555}
+  motorClip: {fileID: 8300000, guid: 965c920d203e0f249b3acb9829d30501, type: 3}
+  ralentiClip: {fileID: 8300000, guid: fac11d327a7c4b847ab6eb3dc25f1edf, type: 3}
+  derrapeClip: {fileID: 8300000, guid: e7a10ef71a94969479c354173f8b8d50, type: 3}
+  frenoClip: {fileID: 8300000, guid: 02b8a4693f7e7df4f92bfce5a29b60a9, type: 3}
 --- !u!1 &1815259256963972543
 GameObject:
   m_ObjectHideFlags: 0
