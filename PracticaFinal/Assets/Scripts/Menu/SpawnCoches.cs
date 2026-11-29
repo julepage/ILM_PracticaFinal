@@ -11,6 +11,8 @@ public class SpawnCoches : MonoBehaviour
         GameObject p1 = Instantiate(gm.personajes[gm.personajeJugador1], new Vector3(-1.2f, 0.429f, -50.2f), Quaternion.identity);
         GameObject p2 = Instantiate(gm.personajes[gm.personajeJugador2], new Vector3(-1.5f, 0.43f, 52.79f), Quaternion.Euler(0f, -180f, 0f));
 
+        AudioManager.Instance.RegistrarCoches(p1, p2);
+
         AplicarTodosLosColoresCarrera(p1, gm.coloresJugador1);
         AplicarTodosLosColoresCarrera(p2, gm.coloresJugador2);
 
