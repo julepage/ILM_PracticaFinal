@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{49029913-eaaa-4a78-affc-680e7c4b9a87}">
+		<property name="assetPath">
+			<value>cheer5.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.7653750000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b72b39f9-ad0c-44c9-a52a-03a0b6b67eef}</destination>
+		</relationship>
+	</object>
+</objects>

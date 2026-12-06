@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{731b7737-97db-4e0a-a151-6badfed947a4}">
+		<property name="assetPath">
+			<value>Claps.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>8.3857499999999998</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b72b39f9-ad0c-44c9-a52a-03a0b6b67eef}</destination>
+		</relationship>
+	</object>
+</objects>

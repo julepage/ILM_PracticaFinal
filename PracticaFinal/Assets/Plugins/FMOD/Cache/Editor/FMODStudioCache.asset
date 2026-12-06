@@ -1,5 +1,32 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7781885120327828503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Stadium_Crowd
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Stadium_Crowd
+  Guid:
+    Data1: 998616398
+    Data2: 1239829367
+    Data3: -609340785
+    Data4: 921462629
+  Banks:
+  - {fileID: -6898283056652531146}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 85553
 --- !u!114 &-6898283056652531146
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15,11 +42,65 @@ MonoBehaviour:
   Path: FMODProject/PracticaFinal_Audio/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639315747932603530
+  lastModified: 639321940469790328
   FileSizes:
   - Name: Desktop
-    Value: 1074
+    Value: 7821376
   Exists: 1
+--- !u!114 &-4120056558777506337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Crowd_Chants
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Crowd_Chants
+  Guid:
+    Data1: 2062081269
+    Data2: 1320521624
+    Data3: -1628174180
+    Data4: 978717273
+  Banks:
+  - {fileID: -6898283056652531146}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 107000
+--- !u!114 &-1758712782328223970
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Crowd_Cheers
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Crowd_Cheers
+  Guid:
+    Data1: -850115287
+    Data2: 1081580653
+    Data3: 164061624
+    Data4: 1360046440
+  Banks:
+  - {fileID: -6898283056652531146}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 30000
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -35,15 +116,57 @@ MonoBehaviour:
   EditorBanks:
   - {fileID: 5973787594227822083}
   - {fileID: -6898283056652531146}
-  EditorEvents: []
+  EditorEvents:
+  - {fileID: -1758712782328223970}
+  - {fileID: -7781885120327828503}
+  - {fileID: 5689385242405057333}
+  - {fileID: 7839364489562354943}
+  - {fileID: -4120056558777506337}
   EditorParameters: []
   MasterBanks:
   - {fileID: -6898283056652531146}
   StringsBanks:
   - {fileID: 5973787594227822083}
   cacheVersion: 131861
-  cacheTime: 639315747932623532
-  SerializableEventsDict: []
+  cacheTime: 639321940469810271
+  SerializableEventsDict:
+  - key: event:/Crowd_Cheers
+    index: 0
+  - key: event:/Stadium_Crowd
+    index: 1
+  - key: event:/Goal_celebration
+    index: 2
+  - key: event:/Crowd_Aplause
+    index: 3
+  - key: event:/Crowd_Chants
+    index: 4
+--- !u!114 &5689385242405057333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Goal_celebration
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Goal_celebration
+  Guid:
+    Data1: -2139844229
+    Data2: 1318239888
+    Data3: -868035930
+    Data4: 901015293
+  Banks:
+  - {fileID: -6898283056652531146}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 10000
 --- !u!114 &5973787594227822083
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -59,8 +182,35 @@ MonoBehaviour:
   Path: FMODProject/PracticaFinal_Audio/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639315747932623532
+  lastModified: 639321940469810271
   FileSizes:
   - Name: Desktop
-    Value: 724
+    Value: 974
   Exists: 1
+--- !u!114 &7839364489562354943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Crowd_Aplause
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Crowd_Aplause
+  Guid:
+    Data1: -955854117
+    Data2: 1298496082
+    Data3: 1958568579
+    Data4: -86961133
+  Banks:
+  - {fileID: -6898283056652531146}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 65000
