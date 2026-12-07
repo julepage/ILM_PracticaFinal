@@ -54,5 +54,9 @@ public class GameManager : MonoBehaviour
     public void CambiarEscena(string nombreEscena)
     {
         SceneManager.LoadScene(nombreEscena);
+        if (nombreEscena == "Arena")
+        {
+            AudioManager.Instance.IniciarAudioArena();
+        }
     }
 }

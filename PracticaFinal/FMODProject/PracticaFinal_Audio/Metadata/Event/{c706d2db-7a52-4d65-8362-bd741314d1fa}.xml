@@ -5,7 +5,7 @@
 			<value>Crowd_Aplause</value>
 		</property>
 		<property name="outputFormat">
-			<value>5</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{f2133129-d86a-445e-9355-126a922f6265}</destination>
@@ -70,6 +70,9 @@
 		<relationship name="modules">
 			<destination>{4cbac0ad-0518-4bca-a336-bddd95618400}</destination>
 		</relationship>
+		<relationship name="markers">
+			<destination>{26009e90-ced5-428f-b7f1-f1c5c0a5fa9f}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{6cba8b1d-31ba-46c1-a5a6-94297c72000f}">
 		<relationship name="effectChain">
@@ -101,6 +104,12 @@
 		<property name="maximumTimeBetweenSounds">
 			<value>60000</value>
 		</property>
+		<property name="minimumScatterDistance">
+			<value>0</value>
+		</property>
+		<property name="maximumScatterDistance">
+			<value>0</value>
+		</property>
 		<property name="volumeRandomization">
 			<value>-3</value>
 		</property>
@@ -120,6 +129,20 @@
 		</relationship>
 		<relationship name="output">
 			<destination>{6cba8b1d-31ba-46c1-a5a6-94297c72000f}</destination>
+		</relationship>
+	</object>
+	<object class="LoopRegion" id="{26009e90-ced5-428f-b7f1-f1c5c0a5fa9f}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="length">
+			<value>65</value>
+		</property>
+		<relationship name="timeline">
+			<destination>{beca8603-b16a-4a66-b54d-817e05157abd}</destination>
+		</relationship>
+		<relationship name="markerTrack">
+			<destination>{1a7a487b-d4a9-442d-99dd-db2c1e7471b3}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{6437f122-0d92-4127-9d9d-cf553807e18d}">
@@ -145,6 +168,9 @@
 	<object class="MixerBusPanner" id="{0ef26ef3-3ab3-4d26-b987-faee14ae8358}" />
 	<object class="MixerBusFader" id="{b9a18d4f-9c62-4a88-880d-f78a48252848}" />
 	<object class="SingleSound" id="{b6e9b9d6-40dd-4376-bd2a-89f8bdd55436}">
+		<property name="volume">
+			<value>-7</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{fcb59dac-27da-4d67-8fa2-2db1b5803f71}</destination>
 		</relationship>

@@ -5,7 +5,7 @@
 			<value>Crowd_Chants</value>
 		</property>
 		<property name="outputFormat">
-			<value>5</value>
+			<value>1</value>
 		</property>
 		<relationship name="folder">
 			<destination>{f2133129-d86a-445e-9355-126a922f6265}</destination>
@@ -70,6 +70,9 @@
 		<relationship name="modules">
 			<destination>{e37efc68-7bf1-4149-96b1-35a0a1d67595}</destination>
 		</relationship>
+		<relationship name="markers">
+			<destination>{56ea954c-1ca8-4a9a-9909-5a4bfdd2953f}</destination>
+		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{189566d9-3d97-4e94-92f5-f872fb349b52}">
 		<relationship name="effectChain">
@@ -101,6 +104,12 @@
 		<property name="maximumTimeBetweenSounds">
 			<value>90000</value>
 		</property>
+		<property name="minimumScatterDistance">
+			<value>0</value>
+		</property>
+		<property name="maximumScatterDistance">
+			<value>0</value>
+		</property>
 		<relationship name="sound">
 			<destination>{c47de0a5-993c-4a30-8388-dcfa9524789c}</destination>
 		</relationship>
@@ -117,6 +126,20 @@
 		</relationship>
 		<relationship name="output">
 			<destination>{189566d9-3d97-4e94-92f5-f872fb349b52}</destination>
+		</relationship>
+	</object>
+	<object class="LoopRegion" id="{56ea954c-1ca8-4a9a-9909-5a4bfdd2953f}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="length">
+			<value>107</value>
+		</property>
+		<relationship name="timeline">
+			<destination>{57cb8d2c-c15d-4e2c-b404-16fcfe059436}</destination>
+		</relationship>
+		<relationship name="markerTrack">
+			<destination>{10005442-f27f-4fb8-b22b-0d5433236761}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{2719b534-44b1-4f04-a868-1c261c9638ce}">

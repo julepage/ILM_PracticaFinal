@@ -1859,6 +1859,7 @@ GameObject:
   m_Component:
   - component: {fileID: 624337138}
   - component: {fileID: 624337137}
+  - component: {fileID: 624337139}
   m_Layer: 0
   m_Name: FMODListener
   m_TagString: Untagged
@@ -1895,6 +1896,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &624337139
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 624337136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64be14b05b70b42428c910b5c0154f09, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODListenerPersistente
 --- !u!1 &646435772
 GameObject:
   m_ObjectHideFlags: 0
@@ -4124,11 +4137,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   musicaAmbiente:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 998616398
+      Data2: 1239829367
+      Data3: -609340785
+      Data4: 921462629
+    Path: event:/Stadium_Crowd
+  canticos:
+    Guid:
+      Data1: 2062081269
+      Data2: 1320521624
+      Data3: -1628174180
+      Data4: 978717273
+    Path: event:/Crowd_Chants
+  aplausos:
+    Guid:
+      Data1: -955854117
+      Data2: 1298496082
+      Data3: 1958568579
+      Data4: -86961133
+    Path: event:/Crowd_Aplause
 --- !u!4 &1999339564
 Transform:
   m_ObjectHideFlags: 0

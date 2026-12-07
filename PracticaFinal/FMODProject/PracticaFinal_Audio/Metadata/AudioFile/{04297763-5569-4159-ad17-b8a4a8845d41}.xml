@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{d11f11d3-94a5-48fc-b6d6-b507d969977f}">
+	<object class="AudioFile" id="{04297763-5569-4159-ad17-b8a4a8845d41}">
 		<property name="assetPath">
-			<value>cheer3.wav</value>
+			<value>cheer9.wav</value>
 		</property>
 		<property name="frequencyInKHz">
-			<value>48</value>
+			<value>96</value>
 		</property>
 		<property name="channelCount">
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>1.3583958333333332</value>
+			<value>6.34375</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{b72b39f9-ad0c-44c9-a52a-03a0b6b67eef}</destination>
