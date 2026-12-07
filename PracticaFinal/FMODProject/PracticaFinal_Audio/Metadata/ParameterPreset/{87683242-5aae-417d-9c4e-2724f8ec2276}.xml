@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{87683242-5aae-417d-9c4e-2724f8ec2276}">
+		<property name="name">
+			<value>JugadorConBalon</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6244ea6b-d5f5-4ce9-8c08-cdfc2b482d82}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{d7790cbc-07c1-4b27-8fcc-b5d7ac515a6f}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{d7790cbc-07c1-4b27-8fcc-b5d7ac515a6f}">
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -18,6 +18,15 @@ public class AudioManager : MonoBehaviour
 
     public EventReference celebracionGol;
 
+    public EventReference cheers;
+    private EventInstance cheersInstance;
+
+    private float parametroActual = 0f;
+    private float parametroObjetivo = 0f;
+
+    [SerializeField]
+    public float velocidadPan = 0.5f;//cuanto mas peque mas lento
+
     private GameObject cocheJugador1;
     private GameObject cocheJugador2;
 
@@ -45,6 +54,18 @@ public class AudioManager : MonoBehaviour
         //aplausosInstance.start();
     }
 
+    private void Update()
+    {
+        parametroActual = Mathf.MoveTowards(parametroActual, parametroObjetivo, velocidadPan * Time.deltaTime);
+
+        if (cheersInstance.isValid())
+        {
+            cheersInstance.setParameterByName("JugadorConBalon", parametroActual);
+            ambienteInstance.setParameterByName("JugadorConBalon", parametroActual);
+            canticosInstance.setParameterByName("JugadorConBalon", parametroActual);
+        }
+    }
+
     public void IniciarAudioArena()
     {
         ambienteInstance = RuntimeManager.CreateInstance(musicaAmbiente);
@@ -55,7 +76,17 @@ public class AudioManager : MonoBehaviour
 
         aplausosInstance = RuntimeManager.CreateInstance(aplausos);
         aplausosInstance.start();
+
+        cheersInstance = RuntimeManager.CreateInstance(cheers);
+        cheersInstance.setParameterByName("JugadorConBalon", 0);
+        cheersInstance.start();
     }
+
+    public void CambiarJugadorConBalon(int jugador)
+    {
+        parametroObjetivo = jugador;
+    }
+
 
     public void ReproducirCelebracionGol()
     {
@@ -80,6 +111,8 @@ public class AudioManager : MonoBehaviour
         canticosInstance.release();
         aplausosInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
         aplausosInstance.release();
+        cheersInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+        cheersInstance.release();
 
         Instance = null;
     }

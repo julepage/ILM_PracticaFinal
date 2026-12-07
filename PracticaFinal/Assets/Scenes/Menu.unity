@@ -4163,6 +4163,14 @@ MonoBehaviour:
       Data3: -868035930
       Data4: 901015293
     Path: event:/Goal_celebration
+  cheers:
+    Guid:
+      Data1: -850115287
+      Data2: 1081580653
+      Data3: 164061624
+      Data4: 1360046440
+    Path: event:/Crowd_Cheers
+  velocidadPan: 2
 --- !u!4 &1999339564
 Transform:
   m_ObjectHideFlags: 0

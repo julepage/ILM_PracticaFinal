@@ -1,5 +1,53 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8800689582789944775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Crowd_Chants/JugadorConBalon
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: JugadorConBalon
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 3290205231
+    data2: 1883496800
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-8637269162643878786
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Stadium_Crowd/JugadorConBalon
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: JugadorConBalon
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 3290205231
+    data2: 1883496800
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-7781885120327828503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -23,7 +71,8 @@ MonoBehaviour:
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
-  Parameters: []
+  Parameters:
+  - {fileID: -8637269162643878786}
   MinDistance: 1
   MaxDistance: 20
   Length: 85553
@@ -42,10 +91,10 @@ MonoBehaviour:
   Path: FMODProject/PracticaFinal_Audio/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639322686322081729
+  lastModified: 639322738980685862
   FileSizes:
   - Name: Desktop
-    Value: 7992320
+    Value: 7994592
   Exists: 1
 --- !u!114 &-4120056558777506337
 MonoBehaviour:
@@ -70,10 +119,35 @@ MonoBehaviour:
   IsStream: 1
   Is3D: 0
   IsOneShot: 0
-  Parameters: []
+  Parameters:
+  - {fileID: -8800689582789944775}
   MinDistance: 1
   MaxDistance: 20
   Length: 107000
+--- !u!114 &-3876161680576217395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Crowd_Cheers/JugadorConBalon
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: JugadorConBalon
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 3290205231
+    data2: 1883496800
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-1758712782328223970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97,7 +171,8 @@ MonoBehaviour:
   IsStream: 0
   Is3D: 0
   IsOneShot: 1
-  Parameters: []
+  Parameters:
+  - {fileID: -3876161680576217395}
   MinDistance: 1
   MaxDistance: 20
   Length: 30000
@@ -128,7 +203,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 5973787594227822083}
   cacheVersion: 131861
-  cacheTime: 639322686322101706
+  cacheTime: 639322738980705877
   SerializableEventsDict:
   - key: event:/Crowd_Cheers
     index: 0
@@ -182,10 +257,10 @@ MonoBehaviour:
   Path: FMODProject/PracticaFinal_Audio/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639322686322101706
+  lastModified: 639322738980705877
   FileSizes:
   - Name: Desktop
-    Value: 974
+    Value: 1030
   Exists: 1
 --- !u!114 &7839364489562354943
 MonoBehaviour:

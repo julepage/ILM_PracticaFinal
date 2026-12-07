@@ -18,6 +18,8 @@ public class BallManager : MonoBehaviour
         {
             lastPlayerTouched = touchingPlayer;
             firstTouchTime = Time.time;
+
+            AudioManager.Instance.CambiarJugadorConBalon(lastPlayerTouched);
         }
     }
 
@@ -70,5 +72,6 @@ public class BallManager : MonoBehaviour
     {
         lastPlayerTouched = 0;
         firstTouchTime = 0f;
+        AudioManager.Instance.CambiarJugadorConBalon(0);
     }
 }
