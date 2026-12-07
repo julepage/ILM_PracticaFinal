@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{902f7f92-f163-4ddc-aa28-2c69d18bc1f1}">
+		<property name="name">
+			<value>Skid_Intensity</value>
+		</property>
+		<relationship name="folder">
+			<destination>{6244ea6b-d5f5-4ce9-8c08-cdfc2b482d82}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{db72ee3c-910b-49f1-8f9c-bebeee7bc6b7}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{db72ee3c-910b-49f1-8f9c-bebeee7bc6b7}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
