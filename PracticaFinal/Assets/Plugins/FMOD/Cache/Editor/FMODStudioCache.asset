@@ -42,10 +42,10 @@ MonoBehaviour:
   Path: FMODProject/PracticaFinal_Audio/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639321940469790328
+  lastModified: 639322667788127771
   FileSizes:
   - Name: Desktop
-    Value: 7821376
+    Value: 7993760
   Exists: 1
 --- !u!114 &-4120056558777506337
 MonoBehaviour:
@@ -69,11 +69,11 @@ MonoBehaviour:
   - {fileID: -6898283056652531146}
   IsStream: 1
   Is3D: 1
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 107000
+  Length: 120000
 --- !u!114 &-1758712782328223970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95,9 +95,10 @@ MonoBehaviour:
   Banks:
   - {fileID: -6898283056652531146}
   IsStream: 0
-  Is3D: 1
+  Is3D: 0
   IsOneShot: 1
-  Parameters: []
+  Parameters:
+  - {fileID: 3254707105202557771}
   MinDistance: 1
   MaxDistance: 20
   Length: 30000
@@ -128,7 +129,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 5973787594227822083}
   cacheVersion: 131861
-  cacheTime: 639321940469810271
+  cacheTime: 639322667788147797
   SerializableEventsDict:
   - key: event:/Crowd_Cheers
     index: 0
@@ -140,6 +141,30 @@ MonoBehaviour:
     index: 3
   - key: event:/Crowd_Chants
     index: 4
+--- !u!114 &3254707105202557771
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Crowd_Cheers/JugadorConBalon
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: JugadorConBalon
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 3980774088
+    data2: 3953647436
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &5689385242405057333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -182,10 +207,10 @@ MonoBehaviour:
   Path: FMODProject/PracticaFinal_Audio/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639321940469810271
+  lastModified: 639322667788147797
   FileSizes:
   - Name: Desktop
-    Value: 974
+    Value: 1030
   Exists: 1
 --- !u!114 &7839364489562354943
 MonoBehaviour:
@@ -209,7 +234,7 @@ MonoBehaviour:
   - {fileID: -6898283056652531146}
   IsStream: 1
   Is3D: 1
-  IsOneShot: 1
+  IsOneShot: 0
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
