@@ -16,6 +16,8 @@ public class AudioManager : MonoBehaviour
     public EventReference aplausos;
     private EventInstance aplausosInstance;
 
+    public EventReference celebracionGol;
+
     private GameObject cocheJugador1;
     private GameObject cocheJugador2;
 
@@ -53,6 +55,11 @@ public class AudioManager : MonoBehaviour
 
         aplausosInstance = RuntimeManager.CreateInstance(aplausos);
         aplausosInstance.start();
+    }
+
+    public void ReproducirCelebracionGol()
+    {
+        RuntimeManager.PlayOneShot(celebracionGol);
     }
 
     public void RegistrarCoches(GameObject jugador1, GameObject jugador2)

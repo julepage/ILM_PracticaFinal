@@ -57,6 +57,7 @@ public class GoalManager : MonoBehaviour
         }
 
         goalScored = true;
+        AudioManager.Instance.ReproducirCelebracionGol();
 
         if (player1Score >= 5 || player2Score >= 5)
         {
