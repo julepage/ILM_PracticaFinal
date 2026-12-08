@@ -2,13 +2,13 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{c706d2db-7a52-4d65-8362-bd741314d1fa}">
 		<property name="name">
-			<value>Crowd_Aplause</value>
+			<value>Crowd_Applause</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
 		</property>
 		<relationship name="folder">
-			<destination>{f2133129-d86a-445e-9355-126a922f6265}</destination>
+			<destination>{c68104b8-ed89-46e9-8fad-a653425531d0}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{027b39b9-95e2-4430-8640-23c2c2e64d68}</destination>
