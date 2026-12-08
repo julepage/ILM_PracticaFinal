@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{ec67c1ea-87ef-4f52-960c-0918f7086356}">
+		<property name="assetPath">
+			<value>SmallCrash (1).wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.5541666666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{b72b39f9-ad0c-44c9-a52a-03a0b6b67eef}</destination>
+		</relationship>
+	</object>
+</objects>

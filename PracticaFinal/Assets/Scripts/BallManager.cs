@@ -8,12 +8,20 @@ public class BallManager : MonoBehaviour
 
     private void OnCollisionEnter(Collision collision)
     {
+        // Reproducir sonido al golpear cualquier objeto
+        float fuerzaImpacto = collision.relativeVelocity.magnitude;
+
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.ReproducirImpactoBalon(fuerzaImpacto);
+        }
+
+        // Detectar si el golpe lo ha dado un jugador
         int touchingPlayer = GetPlayerID(collision.transform);
 
         if (touchingPlayer == 0)
             return;
 
-        // Si cambia el jugador, empieza un nuevo contador
         if (touchingPlayer != lastPlayerTouched)
         {
             lastPlayerTouched = touchingPlayer;
@@ -74,4 +82,5 @@ public class BallManager : MonoBehaviour
         firstTouchTime = 0f;
         AudioManager.Instance.CambiarJugadorConBalon(0);
     }
+
 }

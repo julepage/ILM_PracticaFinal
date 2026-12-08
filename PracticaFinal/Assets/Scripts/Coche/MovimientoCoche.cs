@@ -236,4 +236,22 @@ public class MovimientoCoche : MonoBehaviour
             matLuces.SetFloat("_Intensity", 12f);
         }
     }
+
+    void OnCollisionEnter(Collision collision)
+    {
+        float fuerzaImpacto = collision.impulse.magnitude;
+
+        Debug.Log("Impacto detectado: " + fuerzaImpacto);
+
+        if (fuerzaImpacto < 0.5f)
+            return;
+
+        if (AudioManager.Instance == null)
+            return;
+
+        if (fuerzaImpacto >= 2000f)
+            AudioManager.Instance.ReproducirImpactoHeavy();
+        else
+            AudioManager.Instance.ReproducirImpactoSoft();
+    }
 }

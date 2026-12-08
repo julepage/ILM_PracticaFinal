@@ -9,50 +9,50 @@ public class ControlNiebla : MonoBehaviour
     public float distanciaConNiebla = 5000f;
     public float distanciaSinNiebla = 100000000f;
 
-    private bool estaActiva = true;
+    private bool estaActiva = false;
 
-    void Start()
+    void Start() 
     {
-        if (materialNiebla == null)
-        {
-            enabled = false;
-            return;
-        }
+        //if (materialNiebla == null)
+        //{
+        //    enabled = false;
+        //    return;
+        //}
 
-        AplicarDistancia(distanciaConNiebla);
+        //AplicarDistancia(distanciaConNiebla);
     }
 
     void Update()
     {
-        bool cambiarNiebla = Input.GetKeyDown(teclaNiebla);
+       // bool cambiarNiebla = Input.GetKeyDown(teclaNiebla);
 
-        if (DatosControladores.idFisicoJ1 != -1 && Input.GetKeyDown($"joystick {DatosControladores.idFisicoJ1} button 2"))
-        {
-            cambiarNiebla = true;
-        }
+        //if (DatosControladores.idFisicoJ1 != -1 && Input.GetKeyDown($"joystick {DatosControladores.idFisicoJ1} button 2"))
+        //{
+        //    cambiarNiebla = false;
+        //}
 
-        if (DatosControladores.idFisicoJ2 != -1 && Input.GetKeyDown($"joystick {DatosControladores.idFisicoJ2} button 2"))
-        {
-            cambiarNiebla = true;
-        }
+        //if (DatosControladores.idFisicoJ2 != -1 && Input.GetKeyDown($"joystick {DatosControladores.idFisicoJ2} button 2"))
+        //{
+        //    cambiarNiebla = false;
+        //}
 
-        if (cambiarNiebla)
-        {
-            estaActiva = !estaActiva;
+        //if (cambiarNiebla)
+        //{
+        //    //estaActiva = !estaActiva;
 
-            if (estaActiva)
-            {
-                AplicarDistancia(distanciaConNiebla);
-            }
-            else
-            {
-                AplicarDistancia(distanciaSinNiebla);
-            }
-        }
+        //    if (estaActiva)
+        //    {
+        //        AplicarDistancia(distanciaConNiebla);
+        //    }
+        //    else
+        //    {
+        //        AplicarDistancia(distanciaSinNiebla);
+        //    }
+        //}
     }
 
     void AplicarDistancia(float valor)
     {
-        materialNiebla.SetFloat("_DistanciaNiebla", valor);
+       // materialNiebla.SetFloat("_DistanciaNiebla", valor);
     }
 }

@@ -4170,7 +4170,28 @@ MonoBehaviour:
       Data3: 164061624
       Data4: 1360046440
     Path: event:/Crowd_Cheers
-  velocidadPan: 2
+  velocidadPan: 0.5
+  impactoSoft:
+    Guid:
+      Data1: -2047363610
+      Data2: 1226735231
+      Data3: -499182674
+      Data4: -1875197931
+    Path: event:/Soft_Impact
+  impactoHeavy:
+    Guid:
+      Data1: 534850190
+      Data2: 1094217454
+      Data3: 228721343
+      Data4: 103369556
+    Path: event:/Heavy_Impact
+  impactoBalon:
+    Guid:
+      Data1: -543765244
+      Data2: 1112263377
+      Data3: 575376796
+      Data4: 551868294
+    Path: event:/Ball_Impact
 --- !u!4 &1999339564
 Transform:
   m_ObjectHideFlags: 0

@@ -7,6 +7,7 @@ public class AudioManager : MonoBehaviour
 {
     public static AudioManager Instance;
 
+    //sonidos ambiente
     public EventReference musicaAmbiente;
     private EventInstance ambienteInstance;
 
@@ -26,6 +27,13 @@ public class AudioManager : MonoBehaviour
 
     [SerializeField]
     public float velocidadPan = 0.5f;//cuanto mas peque mas lento
+    //--------------
+
+    //sonidos choques
+    public EventReference impactoSoft;
+    public EventReference impactoHeavy;
+
+    public EventReference impactoBalon;
 
     private GameObject cocheJugador1;
     private GameObject cocheJugador2;
@@ -87,6 +95,25 @@ public class AudioManager : MonoBehaviour
         parametroObjetivo = jugador;
     }
 
+    public void ReproducirImpactoSoft()
+    {
+        RuntimeManager.PlayOneShot(impactoSoft);
+    }
+
+    public void ReproducirImpactoHeavy()
+    {
+        RuntimeManager.PlayOneShot(impactoHeavy);
+    }
+
+    public void ReproducirImpactoBalon(float fuerza)
+    {
+        float volumen = Mathf.Clamp01(fuerza / 40f) * 0.35f;
+
+        EventInstance impacto = RuntimeManager.CreateInstance(impactoBalon);
+        impacto.setVolume(volumen);
+        impacto.start();
+        impacto.release();
+    }
 
     public void ReproducirCelebracionGol()
     {
