@@ -698,10 +698,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputCocheWASD
   coche: {fileID: 9008055077873361752}
   camara: {fileID: 1459874966914105080}
-  sourceMotor: {fileID: 3818461774351979108}
-  sourceRalenti: {fileID: 3818461774351979108}
-  sourceDerrape: {fileID: 3818461774351979108}
-  sourceFreno: {fileID: 3818461774351979108}
 --- !u!82 &3818461774351979108
 AudioSource:
   m_ObjectHideFlags: 0
@@ -831,10 +827,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputCocheFlechas
   coche: {fileID: 9008055077873361752}
   camara: {fileID: 1459874966914105080}
-  sourceMotor: {fileID: 3818461774351979108}
-  sourceRalenti: {fileID: 3818461774351979108}
-  sourceDerrape: {fileID: 3818461774351979108}
-  sourceFreno: {fileID: 3818461774351979108}
 --- !u!114 &450196622894009800
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -850,10 +842,6 @@ MonoBehaviour:
   coche: {fileID: 9008055077873361752}
   camara: {fileID: 1459874966914105080}
   numeroJugador: 1
-  sourceMotor: {fileID: 3818461774351979108}
-  sourceRalenti: {fileID: 3818461774351979108}
-  sourceDerrape: {fileID: 3818461774351979108}
-  sourceFreno: {fileID: 3818461774351979108}
 --- !u!1001 &3711503199550857186
 PrefabInstance:
   m_ObjectHideFlags: 0

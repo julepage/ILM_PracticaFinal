@@ -389,7 +389,7 @@
 			<value>10</value>
 		</property>
 		<property name="pitch">
-			<value>-24</value>
+			<value>-12</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{8e5a2cef-30ca-4685-b92e-6ee560dcb705}</destination>
@@ -493,7 +493,7 @@
 			<value>10</value>
 		</property>
 		<property name="pitch">
-			<value>-12</value>
+			<value>-6</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{8e5a2cef-30ca-4685-b92e-6ee560dcb705}</destination>
@@ -597,7 +597,7 @@
 			<value>10</value>
 		</property>
 		<property name="pitch">
-			<value>-4</value>
+			<value>-2</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{8e5a2cef-30ca-4685-b92e-6ee560dcb705}</destination>
